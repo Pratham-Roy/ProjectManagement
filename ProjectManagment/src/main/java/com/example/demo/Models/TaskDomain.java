@@ -1,0 +1,18 @@
+package com.example.demo.Models;
+
+public enum TaskDomain {
+    SOFTWARE_DEVELOPMENT,
+    MARKETING,
+    SALES,
+    HR,
+    FINANCE,
+    CUSTOMER_SUPPORT,
+    RESEARCH_AND_DEVELOPMENT,
+    DESIGN,
+    DEPLOYMENT,
+    TESTING,
+    PROJECT_MANAGEMENT,
+    DELIVERY,
+    MENTAINANCE,
+    QUALITY_ASSURANCE
+}
